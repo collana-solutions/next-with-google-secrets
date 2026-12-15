@@ -36,6 +36,9 @@ updates:
       # https://github.com/typescript-eslint/typescript-eslint/issues/10940
       - dependency-name: "typescript"
         update-types: ["version-update:semver-major"]
+      # @google-cloud/secret-manager 8 needs Node 22, and this package supports Node 18.
+      - dependency-name: "@google-cloud/secret-manager"
+        update-types: ["version-update:semver-major"]
     groups:
       npm-ecosystem:
         patterns:
